@@ -29,6 +29,7 @@ Deployed API 	https://api.ourtripverse.com/
 Slack 	https://cs421sp23.slack.com/archives/C04LCB8UYQP
 Zoom 	https://jhubluejays.zoom.us/j/97259281531
 Availability 	https://www.when2meet.com/?18526265-rWaaN
+
 Docuemntation
 
 See the project [README](https://github.com/cs421sp23-homework/sp23-oose-project-team-12/blob/main/README.md) for running the app locally. For all else, see the Sidebar 👉.
