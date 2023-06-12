@@ -20,16 +20,5 @@ Availability | https://www.when2meet.com/?18526265-rWaaN
 <h2><a id="user-content-docuemntation" class="anchor" aria-hidden="true" href="https://github.com/cs421sp23-homework/sp23-oose-project-team-12/wiki#docuemntation"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h2><h2>Docuemntation</h2>
 <p>See the project <a href="https://github.com/cs421sp23-homework/sp23-oose-project-team-12/blob/main/README.md">README</a> for running the app locally. For all else, see the Sidebar <g-emoji class="g-emoji" alias="point_right" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f449.png">👉</g-emoji>.</p><!--EndFragment-->
 </body>
-</html>Links
-Resource 	Link
-Repository 	https://github.com/cs421sp23-homework/sp23-oose-project-team-12
-Documentation 	https://github.com/cs421sp23-homework/sp23-oose-project-team-12/wiki
-Deployed App 	https://home.ourtripverse.com/
-Deployed API 	https://api.ourtripverse.com/
-Slack 	https://cs421sp23.slack.com/archives/C04LCB8UYQP
-Zoom 	https://jhubluejays.zoom.us/j/97259281531
-Availability 	https://www.when2meet.com/?18526265-rWaaN
+</html>
 
-Docuemntation
-
-See the project [README](https://github.com/cs421sp23-homework/sp23-oose-project-team-12/blob/main/README.md) for running the app locally. For all else, see the Sidebar 👉.
